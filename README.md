@@ -1,4 +1,4 @@
-# Study Case: AIConnect
+# AIConnect
 ## Elevate the Flight Experience
 
 > **Project Type:** Digital Transformation and Innovation Project — User-Centric Design
